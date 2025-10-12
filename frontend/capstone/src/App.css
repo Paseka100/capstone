@@ -1,0 +1,32 @@
+.input-box{
+    display:grid;
+    height:5vh;
+    background-color: #f0f0f0;
+    border: 2px solid blue;
+    border-radius: 20px;
+    padding:20px;
+    width:50vh;
+
+}
+.submit-button{
+    display:grid;
+    border:2px solid blue;
+    width: 40vh;
+    height: 10vh;
+   padding: 20px;
+    margin-left: 65px;; 
+  
+}
+
+.form-box{
+    display:grid;
+    height:80vh ;
+    border:2px solid blue;
+    width:80vh;
+    margin-left: 50vh;
+    margin-right: 50vh;
+    margin-top: 10vh;
+    margin-bottom: 10vh;
+    border-radius: 20px;
+
+}
